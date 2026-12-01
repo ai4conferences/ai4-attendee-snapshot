@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T01:29:11+00:00",
+  "updated_at": "2026-12-01T04:24:49+00:00",
   "total_companies": 5940,
   "total_attendees": 10113,
   "industries": [
@@ -46984,14 +46984,6 @@
       "attendee_count": 1
     },
     {
-      "name": "Vanderbilt University Medical Center",
-      "industries": [
-        "Healthcare"
-      ],
-      "fortune500": false,
-      "attendee_count": 1
-    },
-    {
       "name": "VanEck",
       "industries": [
         "Financial Services"
@@ -48104,6 +48096,14 @@
       "name": "VSP Vision",
       "industries": [
         "Insurance"
+      ],
+      "fortune500": false,
+      "attendee_count": 1
+    },
+    {
+      "name": "VU Health",
+      "industries": [
+        "Healthcare"
       ],
       "fortune500": false,
       "attendee_count": 1
