@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:24:49+00:00",
+  "updated_at": "2026-12-08T03:21:18+00:00",
   "total_companies": 5940,
   "total_attendees": 10113,
   "industries": [
@@ -2967,7 +2967,7 @@
       "attendee_count": 1
     },
     {
-      "name": "Amtrak (National Railroad Corporation)",
+      "name": "Amtrak",
       "industries": [
         "Other"
       ],
@@ -7956,7 +7956,7 @@
       "attendee_count": 2
     },
     {
-      "name": "Carfax",
+      "name": "Carfax, Inc.",
       "industries": [
         "Automotive"
       ],
@@ -15893,7 +15893,7 @@
       "attendee_count": 1
     },
     {
-      "name": "Fairfield-Maxwell Ltd․",
+      "name": "Fairfield-Maxwell Ltd.",
       "industries": [
         "Financial Services"
       ],
@@ -22165,7 +22165,7 @@
       "attendee_count": 1
     },
     {
-      "name": "InsCipher",
+      "name": "InsCipher, LLC",
       "industries": [
         "Insurance",
         "Startups",
@@ -25024,7 +25024,7 @@
       "attendee_count": 2
     },
     {
-      "name": "Leaco Rural Telephone",
+      "name": "Leaco Rural Telephone Cooperative",
       "industries": [
         "Other",
         "Startups"
@@ -32947,7 +32947,7 @@
         "Startups"
       ],
       "fortune500": false,
-      "attendee_count": 3
+      "attendee_count": 2
     },
     {
       "name": "Penn State's Center for Supply Chain Research",
@@ -32972,7 +32972,7 @@
         "Education"
       ],
       "fortune500": false,
-      "attendee_count": 1
+      "attendee_count": 2
     },
     {
       "name": "Pennsylvania Turnpike Commission",
@@ -34778,7 +34778,7 @@
       "attendee_count": 1
     },
     {
-      "name": "QSS Technosoft Inc․",
+      "name": "QSS Technosoft Inc.",
       "industries": [
         "Startups",
         "Technology"
@@ -37954,10 +37954,10 @@
       "attendee_count": 2
     },
     {
-      "name": "SendtoWin",
+      "name": "SendTech",
       "industries": [
-        "Other",
-        "Startups"
+        "Startups",
+        "Technology"
       ],
       "fortune500": false,
       "attendee_count": 1
@@ -46547,6 +46547,14 @@
       "attendee_count": 1
     },
     {
+      "name": "US Air Force",
+      "industries": [
+        "Government"
+      ],
+      "fortune500": false,
+      "attendee_count": 1
+    },
+    {
       "name": "US Army INSCOM",
       "industries": [
         "Government",
@@ -46588,14 +46596,6 @@
     },
     {
       "name": "US Department of Homeland Security",
-      "industries": [
-        "Government"
-      ],
-      "fortune500": false,
-      "attendee_count": 1
-    },
-    {
-      "name": "US Dept․ of the Air Force",
       "industries": [
         "Government"
       ],
